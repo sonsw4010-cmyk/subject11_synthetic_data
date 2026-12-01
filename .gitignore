@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Input / generated image data
+data/
+results/
+
+# Model weights
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Day 01 large reports
+day01_image_aug_vae/reports/*/qa_results.csv
+day01_image_aug_vae/reports/*/synthetic_metadata.csv
+day01_image_aug_vae/reports/*/vae_loss_*.csv
+
+# Environment freeze
+reports/environment_freeze*.txt
+**/reports/environment_freeze*.txt
+
+# Model cache
+.cache/
+huggingface/
+
+# Editor / OS
+.vscode/
+.DS_Store

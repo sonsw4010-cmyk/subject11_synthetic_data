@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Model weights
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated images
+results/
+
+# Model cache
+.cache/
+huggingface/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
